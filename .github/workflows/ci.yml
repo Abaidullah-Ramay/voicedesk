@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend (lint, types, tests, eval)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.5"
+      - name: Install (locked, with LiveKit extra so its adapter tests run)
+        run: uv sync --frozen --extra livekit
+      - name: Lint and format
+        run: |
+          uv run ruff check src tests scripts
+          uv run ruff format --check src tests scripts
+      - name: Type check
+        run: uv run mypy
+      - name: Verify fixtures and seed
+        run: uv run voicedesk seed
+      - name: Tests (no network; live tests skip without credentials)
+        run: uv run pytest -q
+      - name: Fixture evaluation reproduces committed reports
+        run: |
+          for split in dev holdout probe; do
+            uv run voicedesk eval --split "$split" --out ".runtime/ci-eval-$split"
+            uv run python scripts/check_eval_reproducible.py "reports/fixture-$split" ".runtime/ci-eval-$split"
+          done
+
+  frontend:
+    name: Frontend (lint, types, build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+
+  docker:
+    name: Container build and readiness
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start the stack
+        run: docker compose up --build -d --wait --wait-timeout 120
+      - name: Check readiness
+        run: |
+          curl -fsS http://127.0.0.1:8108/readyz
+          curl -fsS -o /dev/null http://127.0.0.1:3108/
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs
+      - name: Stop
+        if: always()
+        run: docker compose down -v

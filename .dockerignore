@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+!.env.example
+.venv
+.runtime
+.mypy_cache
+.pytest_cache
+.ruff_cache
+**/__pycache__
+frontend
+reports
+docs
+tests
+scripts
+.claude

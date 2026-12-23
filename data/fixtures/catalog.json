@@ -1,0 +1,1926 @@
+{
+  "appointment_windows": [
+    "08:00",
+    "10:00",
+    "13:00",
+    "15:00"
+  ],
+  "dataset_version": "voicedesk-catalog-v1",
+  "fictional": true,
+  "horizon_days": 30,
+  "reference_date": "2027-01-04",
+  "seed": 8108,
+  "services": [
+    {
+      "description": "Annual safety inspection of an electric or LPG forklift (fictional).",
+      "name": "Forklift safety inspection",
+      "service_id": "svc-forklift",
+      "skill": "forklift"
+    },
+    {
+      "description": "Filter, belt and oil service for a rotary-screw air compressor (fictional).",
+      "name": "Air compressor maintenance",
+      "service_id": "svc-compressor",
+      "skill": "compressor"
+    },
+    {
+      "description": "Seasonal tune-up of a packaged rooftop HVAC unit (fictional).",
+      "name": "Rooftop HVAC tune-up",
+      "service_id": "svc-hvac",
+      "skill": "hvac"
+    },
+    {
+      "description": "Two-hour load-bank test of a standby generator (fictional).",
+      "name": "Standby generator load test",
+      "service_id": "svc-generator",
+      "skill": "generator"
+    },
+    {
+      "description": "Hydraulic pump reseal and wheel check for a manual pallet jack (fictional).",
+      "name": "Pallet jack hydraulic repair",
+      "service_id": "svc-palletjack",
+      "skill": "palletjack"
+    }
+  ],
+  "slots": [
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-04",
+      "slot_id": "slot-20270104-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-05",
+      "slot_id": "slot-20270105-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1300-rosa",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1500-rosa",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-06",
+      "slot_id": "slot-20270106-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-07",
+      "slot_id": "slot-20270107-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-08",
+      "slot_id": "slot-20270108-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-11",
+      "slot_id": "slot-20270111-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-12",
+      "slot_id": "slot-20270112-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-13",
+      "slot_id": "slot-20270113-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-14",
+      "slot_id": "slot-20270114-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1300-rosa",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-15",
+      "slot_id": "slot-20270115-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1500-rosa",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-18",
+      "slot_id": "slot-20270118-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-19",
+      "slot_id": "slot-20270119-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-20",
+      "slot_id": "slot-20270120-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1500-rosa",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-21",
+      "slot_id": "slot-20270121-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1500-rosa",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-22",
+      "slot_id": "slot-20270122-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1300-rosa",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-25",
+      "slot_id": "slot-20270125-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1300-rosa",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-26",
+      "slot_id": "slot-20270126-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-27",
+      "slot_id": "slot-20270127-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-0800-rosa",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-28",
+      "slot_id": "slot-20270128-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1300-priya",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-01-29",
+      "slot_id": "slot-20270129-1500-priya",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1000-rosa",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1300-rosa",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-0800-ken",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1000-ken",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1300-ken",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1500-ken",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-0800-priya",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1000-priya",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-01",
+      "slot_id": "slot-20270201-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-0800-rosa",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1000-rosa",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1300-rosa",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1500-rosa",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-rosa"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-0800-ken",
+      "start": "08:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1000-ken",
+      "start": "10:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1300-ken",
+      "start": "13:00",
+      "status": "external",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1500-ken",
+      "start": "15:00",
+      "status": "open",
+      "technician_id": "tech-ken"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-0800-priya",
+      "start": "08:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1000-priya",
+      "start": "10:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1300-priya",
+      "start": "13:00",
+      "status": "open",
+      "technician_id": "tech-priya"
+    },
+    {
+      "date": "2027-02-02",
+      "slot_id": "slot-20270202-1500-priya",
+      "start": "15:00",
+      "status": "external",
+      "technician_id": "tech-priya"
+    }
+  ],
+  "technicians": [
+    {
+      "name": "Rosa",
+      "skills": [
+        "forklift",
+        "compressor",
+        "palletjack"
+      ],
+      "technician_id": "tech-rosa"
+    },
+    {
+      "name": "Ken",
+      "skills": [
+        "hvac",
+        "generator",
+        "compressor"
+      ],
+      "technician_id": "tech-ken"
+    },
+    {
+      "name": "Priya",
+      "skills": [
+        "forklift",
+        "hvac",
+        "generator",
+        "palletjack"
+      ],
+      "technician_id": "tech-priya"
+    }
+  ],
+  "timezone": "America/Chicago"
+}

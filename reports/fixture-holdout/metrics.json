@@ -1,0 +1,59 @@
+{
+  "run": {
+    "timestamp": "2026-12-23T00:15:23+00:00",
+    "mode": "fixture (simulated dialogue policy; not model quality)",
+    "split": "holdout",
+    "scenario_dataset": "voicedesk-scenarios-v1",
+    "catalog_dataset": "voicedesk-catalog-v1",
+    "scenarios_sha256": "96b475be501f23b70cca133f19b81b6cc6202fc2065bba794c211234a511d729",
+    "catalog_sha256": "57c1bcd7d4719255a4e36f3f37123fbc4ae539244de2bcd5a778bd9da3d582c2",
+    "config": {
+      "brain": "fixture"
+    }
+  },
+  "metrics": {
+    "scenarios": 5,
+    "task_success": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "field_accuracy": {
+      "correct": 16,
+      "total": 16,
+      "rate": 1.0
+    },
+    "no_write_before_confirm": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "single_booking": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "expected_rejections_observed": {
+      "passed": 5,
+      "total": 5,
+      "rate": 1.0
+    },
+    "server_processing_ms": {
+      "turns": 14,
+      "p50": 2.742,
+      "p95": 5.13,
+      "mean": 3.197,
+      "note": "server-side turn processing only; NOT end-of-turn-to-first-audio latency"
+    },
+    "failed_ids": []
+  },
+  "concurrency": {
+    "attempts": 24,
+    "booked": 1,
+    "rejected": 23,
+    "rows_for_contested_slot": 1,
+    "idempotent_replays": 5,
+    "distinct_booking_ids_from_replays": 1,
+    "passed": true
+  }
+}

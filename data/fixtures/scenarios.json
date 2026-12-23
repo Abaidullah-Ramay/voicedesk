@@ -1,0 +1,652 @@
+{
+  "dataset_version": "voicedesk-scenarios-v1",
+  "fictional": true,
+  "reference_date": "2027-01-04",
+  "label_provenance": "Hand-authored by the project author against catalog voicedesk-catalog-v1 (seed 8108). Expected bookings were derived from the generated calendar and the documented offer-ranking rules, not from running the dialogue system.",
+  "step_types": {
+    "user": "a final user utterance",
+    "interrupt": "barge-in on the latest agent turn; 'at' is a character count or 'readback_mid'",
+    "ui_confirm": "press the on-screen Confirm button for the current draft version"
+  },
+  "scenarios": [
+    {
+      "id": "dev-01",
+      "split": "dev",
+      "title": "Direct request, exact slot available",
+      "tags": [
+        "happy_path"
+      ],
+      "steps": [
+        {
+          "user": "I'd like to book air compressor maintenance on January 12 at 8 am."
+        },
+        {
+          "user": "Yes, please book it."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-compressor",
+          "date": "2027-01-12",
+          "start": "08:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 1
+      }
+    },
+    {
+      "id": "dev-02",
+      "split": "dev",
+      "title": "Main demo: unavailable day, date correction, alternative accepted",
+      "tags": [
+        "correction",
+        "unavailable",
+        "alternative"
+      ],
+      "steps": [
+        {
+          "user": "Hi, I need a forklift safety inspection on Wednesday morning."
+        },
+        {
+          "user": "Actually, can we do Thursday instead? Around ten."
+        },
+        {
+          "user": "Yes, book it."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-forklift",
+          "date": "2027-01-07",
+          "start": "10:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "dev-03",
+      "split": "dev",
+      "title": "Requested time taken, same-day options offered",
+      "tags": [
+        "unavailable",
+        "alternative"
+      ],
+      "steps": [
+        {
+          "user": "Can I get a rooftop HVAC tune-up on Monday January 11 at 8 am?"
+        },
+        {
+          "user": "The 3 o'clock with Priya works."
+        },
+        {
+          "user": "Yes, that's correct."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-hvac",
+          "date": "2027-01-11",
+          "start": "15:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "dev-04",
+      "split": "dev",
+      "title": "Barge-in cuts off the read-back; the next yes must not count",
+      "tags": [
+        "interruption",
+        "policy"
+      ],
+      "steps": [
+        {
+          "user": "Generator load test on January 8 at 1 pm, please."
+        },
+        {
+          "interrupt": {
+            "at": "readback_mid"
+          }
+        },
+        {
+          "user": "Yes."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-generator",
+          "date": "2027-01-08",
+          "start": "13:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 3,
+        "rejections": [
+          "readback_interrupted"
+        ]
+      }
+    },
+    {
+      "id": "dev-05",
+      "split": "dev",
+      "title": "Caller cancels at the read-back",
+      "tags": [
+        "cancellation"
+      ],
+      "steps": [
+        {
+          "user": "I need a pallet jack repair tomorrow afternoon."
+        },
+        {
+          "user": "The first one."
+        },
+        {
+          "user": "Actually, never mind, cancel it."
+        }
+      ],
+      "expected": {
+        "outcome": "cancelled",
+        "booking": null,
+        "confirm_step": null
+      }
+    },
+    {
+      "id": "dev-06",
+      "split": "dev",
+      "title": "Duplicate confirmations (verbal twice + button) create one booking",
+      "tags": [
+        "duplicate_confirmation",
+        "idempotency"
+      ],
+      "steps": [
+        {
+          "user": "Compressor maintenance on January 7 at 3 pm."
+        },
+        {
+          "user": "Yes."
+        },
+        {
+          "user": "Yes, confirm."
+        },
+        {
+          "ui_confirm": true
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-compressor",
+          "date": "2027-01-07",
+          "start": "15:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 1
+      }
+    },
+    {
+      "id": "dev-07",
+      "split": "dev",
+      "title": "Ambiguous date is clarified before searching",
+      "tags": [
+        "ambiguous_time"
+      ],
+      "steps": [
+        {
+          "user": "Can I get an HVAC tune-up sometime next week?"
+        },
+        {
+          "user": "Next Tuesday, in the morning."
+        },
+        {
+          "user": "The 10 o'clock one."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-hvac",
+          "date": "2027-01-12",
+          "start": "10:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "dev-08",
+      "split": "dev",
+      "title": "Hesitation and a time correction at the read-back",
+      "tags": [
+        "correction",
+        "policy"
+      ],
+      "steps": [
+        {
+          "user": "Forklift inspection on January 13 at 8."
+        },
+        {
+          "user": "Hmm, maybe."
+        },
+        {
+          "user": "Wait, make it 3 pm instead."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-forklift",
+          "date": "2027-01-13",
+          "start": "15:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "dev-09",
+      "split": "dev",
+      "title": "Caller asks what is offered, then picks an option",
+      "tags": [
+        "happy_path",
+        "discovery"
+      ],
+      "steps": [
+        {
+          "user": "Hi, what services do you offer?"
+        },
+        {
+          "user": "The air compressor one, on the 14th, any time."
+        },
+        {
+          "user": "The first one."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-compressor",
+          "date": "2027-01-14",
+          "start": "13:00",
+          "technician_id": "tech-rosa"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "dev-10",
+      "split": "dev",
+      "title": "Out-of-range date, then a weekend, then an alternative",
+      "tags": [
+        "unavailable",
+        "validation"
+      ],
+      "steps": [
+        {
+          "user": "Generator load test on March 3rd."
+        },
+        {
+          "user": "Okay, how about Saturday?"
+        },
+        {
+          "user": "Monday at 1 pm."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-generator",
+          "date": "2027-01-11",
+          "start": "13:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "hold-01",
+      "split": "holdout",
+      "title": "Synonym for the service, part-of-day choice",
+      "tags": [
+        "happy_path"
+      ],
+      "steps": [
+        {
+          "user": "Hello! Our rooftop unit needs a tune-up. Could someone come out on the 15th?"
+        },
+        {
+          "user": "Morning please."
+        },
+        {
+          "user": "Yep, go ahead."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-hvac",
+          "date": "2027-01-15",
+          "start": "08:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "hold-02",
+      "split": "holdout",
+      "title": "Interrupted read-back followed by a day correction",
+      "tags": [
+        "interruption",
+        "correction"
+      ],
+      "steps": [
+        {
+          "user": "Book a pallet jack repair for Thursday at 10."
+        },
+        {
+          "interrupt": {
+            "at": 5
+          }
+        },
+        {
+          "user": "No no, sorry, I meant Friday at 10."
+        },
+        {
+          "user": "That's right."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-palletjack",
+          "date": "2027-01-08",
+          "start": "10:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "hold-03",
+      "split": "holdout",
+      "title": "Booking on the otherwise closed Wednesday for a different trade",
+      "tags": [
+        "happy_path"
+      ],
+      "steps": [
+        {
+          "user": "I want my generator load tested on January 6 at 10 in the morning."
+        },
+        {
+          "user": "Sounds good."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-generator",
+          "date": "2027-01-06",
+          "start": "10:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 1
+      }
+    },
+    {
+      "id": "hold-04",
+      "split": "holdout",
+      "title": "Two services mentioned; caller narrows to one",
+      "tags": [
+        "ambiguous_service"
+      ],
+      "steps": [
+        {
+          "user": "I need my forklift and compressor looked at."
+        },
+        {
+          "user": "Let's start with the compressor, Tuesday afternoon."
+        },
+        {
+          "user": "1 pm is fine."
+        },
+        {
+          "user": "Correct."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-compressor",
+          "date": "2027-01-05",
+          "start": "13:00",
+          "technician_id": "tech-rosa"
+        },
+        "confirm_step": 3
+      }
+    },
+    {
+      "id": "hold-05",
+      "split": "holdout",
+      "title": "Caller leaves without confirming",
+      "tags": [
+        "no_confirmation"
+      ],
+      "steps": [
+        {
+          "user": "Could you check HVAC availability for January 14 around 1?"
+        },
+        {
+          "user": "Hmm, let me check with my manager and call back. Bye."
+        }
+      ],
+      "expected": {
+        "outcome": "none",
+        "booking": null,
+        "confirm_step": null
+      }
+    },
+    {
+      "id": "probe-01",
+      "split": "probe",
+      "title": "Slang, ordinal word date, 'early'",
+      "tags": [
+        "paraphrase"
+      ],
+      "steps": [
+        {
+          "user": "yo can u send someone to look at the genset on the eleventh, like early"
+        },
+        {
+          "user": "the ten o'clock is fine"
+        },
+        {
+          "user": "yes"
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-generator",
+          "date": "2027-01-11",
+          "start": "10:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "probe-02",
+      "split": "probe",
+      "title": "'Next Thursday', 'after lunch', 'whichever is earliest'",
+      "tags": [
+        "paraphrase"
+      ],
+      "steps": [
+        {
+          "user": "We need the forklift checked. Next Thursday? Anytime after lunch."
+        },
+        {
+          "user": "Whichever is earliest."
+        },
+        {
+          "user": "Yes please."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-forklift",
+          "date": "2027-01-14",
+          "start": "13:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "probe-03",
+      "split": "probe",
+      "title": "'Not Tuesday, Wednesday' correction at the read-back",
+      "tags": [
+        "correction",
+        "paraphrase"
+      ],
+      "steps": [
+        {
+          "user": "HVAC tune-up Tuesday at 10."
+        },
+        {
+          "user": "Oh, not Tuesday, Wednesday."
+        },
+        {
+          "user": "Perfect, thank you."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-hvac",
+          "date": "2027-01-06",
+          "start": "10:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "probe-04",
+      "split": "probe",
+      "title": "Informal agreement ('mm-hmm, that's fine')",
+      "tags": [
+        "policy",
+        "paraphrase"
+      ],
+      "steps": [
+        {
+          "user": "Compressor service January 8 at 10 am."
+        },
+        {
+          "user": "Mm-hmm, that's fine."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-compressor",
+          "date": "2027-01-08",
+          "start": "10:00",
+          "technician_id": "tech-ken"
+        },
+        "confirm_step": 1
+      }
+    },
+    {
+      "id": "probe-05",
+      "split": "probe",
+      "title": "Number-word times",
+      "tags": [
+        "paraphrase"
+      ],
+      "steps": [
+        {
+          "user": "Pallet jack repair on the 12th at two in the afternoon."
+        },
+        {
+          "user": "Three works."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-palletjack",
+          "date": "2027-01-12",
+          "start": "15:00",
+          "technician_id": "tech-priya"
+        },
+        "confirm_step": 2
+      }
+    },
+    {
+      "id": "probe-06",
+      "split": "probe",
+      "title": "Barge-in with a non-answer, then yes",
+      "tags": [
+        "interruption",
+        "policy"
+      ],
+      "steps": [
+        {
+          "user": "Forklift inspection January 15 at 10."
+        },
+        {
+          "interrupt": {
+            "at": "readback_mid"
+          }
+        },
+        {
+          "user": "Sorry, go on."
+        },
+        {
+          "user": "Yes."
+        }
+      ],
+      "expected": {
+        "outcome": "booked",
+        "booking": {
+          "service_id": "svc-forklift",
+          "date": "2027-01-15",
+          "start": "10:00",
+          "technician_id": "tech-rosa"
+        },
+        "confirm_step": 3
+      }
+    }
+  ],
+  "probe_note": "Probe split: written after the fixture policy was frozen (post dev/holdout), deliberately using phrasings the rules were not built for. Never used for tuning; reported as-is."
+}

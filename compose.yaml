@@ -1,0 +1,49 @@
+# Local, loopback-only stack. Run from the project root: `docker compose up --build`.
+name: voicedesk-08
+
+services:
+  api:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      VOICEDESK_API_HOST: 0.0.0.0
+      VOICEDESK_RUNTIME_DIR: /app/.runtime
+    ports:
+      - "127.0.0.1:${VOICEDESK_API_PORT:-8108}:8108"
+    volumes:
+      - runtime:/app/.runtime
+    restart: unless-stopped
+
+  ui:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_VOICEDESK_API_URL: ${NEXT_PUBLIC_VOICEDESK_API_URL:-http://127.0.0.1:8108}
+    ports:
+      - "127.0.0.1:${VOICEDESK_UI_PORT:-3108}:3108"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Optional LiveKit worker; needs LIVEKIT_* and inference access. Start with `--profile livekit`.
+  worker:
+    build: .
+    profiles: ["livekit"]
+    command: ["voicedesk", "worker", "start"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      VOICEDESK_WORKER_API_BASE_URL: http://api:8108
+    healthcheck:
+      disable: true
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  runtime:
