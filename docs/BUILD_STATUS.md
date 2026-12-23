@@ -9,7 +9,7 @@ Living record of the plan, decisions, checkpoints and *actual* verification resu
 - [x] M3 Vertical slice — transcript session → fixture dialogue policy → tools → draft → read-back → confirm → transactional commit; API + UI.
 - [x] M4 Core — Claude live brain (bounded tool loop), interruptions/barge-in, browser voice mode, LiveKit worker + token minting, latency instrumentation, polished UI. *Live Claude/LiveKit runs pending credentials + approval.*
 - [x] M5 Evaluation — 15 scenarios (dev 10 / holdout 5) + 6 post-freeze probe, deterministic scorers, concurrency stress, report.
-- [x] M6 Delivery — lint/format/types/tests/e2e, Docker/Compose, CI, README, CASE_STUDY, DEPLOYMENT, EVALUATION_REPORT, final review. *Not pushed/deployed (awaiting owner review).*
+- [x] M6 Delivery — lint/format/types/tests/e2e, Docker/Compose, CI, README, CASE_STUDY, DEPLOYMENT, EVALUATION_REPORT, final review. *Pushed to github.com/Abaidullah-Ramay/voicedesk (public) on 2026-12-23; not deployed.*
 
 ## Architecture decisions (ADR-lite)
 
@@ -63,11 +63,11 @@ Unit (NLU, policy gate, tools, store invariants), integration (API contract, SSE
 | Frontend | `npm run lint` · `npm run typecheck` · `npm run build` | clean |
 | Browser smoke | `uv run --group e2e python scripts/ui_smoke.py` | passed (dev servers; docker compose; reused-DB fallback with `--reused-db`) |
 | Containers | `docker compose up --build -d --wait` | api + ui healthy, non-root, 127.0.0.1 only |
-| CI workflow | — | written, YAML/compose validated locally; **not yet run on GitHub** (repo not pushed) |
+| CI workflow | GitHub Actions run 51405945384 on `40de769` | backend, frontend and container jobs all passed |
 
 ## Pending (needs owner input)
 
 - Live Claude run (key + spend approval): `VOICEDESK_RUN_LIVE_TESTS=1 uv run pytest tests/live -m live -s`; `uv run voicedesk eval --brain claude --split dev`.
 - LiveKit end-to-end (LiveKit project + inference access): `uv run voicedesk worker dev`.
 - Real-microphone latency benchmark (human speaker).
-- License selection; GitHub push/CI run.
+- License selection.
